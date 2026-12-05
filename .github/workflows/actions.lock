@@ -19,7 +19,7 @@ workflows:
     '.github/workflows/release.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f'
-        - 'rubygems/release-gem@5c53f5308233b7c0f47411f0471b3faae6fa57b2'
+        - 'rubygems/release-gem@2654a0fe0dc39725c07fe84d7fe863a084f2424e'
     '.github/workflows/workflow-lint.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1'
@@ -54,18 +54,18 @@ dependencies:
         commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
         owner_id: 210414
         repo_id: 231208785
-    'rubygems/configure-rubygems-credentials@dc5a8d8553e6ee01fc26761a49e99e733d17954a':
-        ref: 'v2.1.0'
-        commit: 'sha1-dc5a8d8553e6ee01fc26761a49e99e733d17954a'
+    'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f':
+        ref: 'v2.2.0'
+        commit: 'sha1-c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f'
         owner_id: 208761
         repo_id: 631633510
-    'rubygems/release-gem@5c53f5308233b7c0f47411f0471b3faae6fa57b2':
-        ref: 'v1.4.2'
-        commit: 'sha1-5c53f5308233b7c0f47411f0471b3faae6fa57b2'
+    'rubygems/release-gem@2654a0fe0dc39725c07fe84d7fe863a084f2424e':
+        ref: 'v1.5.0'
+        commit: 'sha1-2654a0fe0dc39725c07fe84d7fe863a084f2424e'
         owner_id: 208761
         repo_id: 731435765
         uses:
-            - 'rubygems/configure-rubygems-credentials@dc5a8d8553e6ee01fc26761a49e99e733d17954a'
+            - 'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f'
     'zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1':
         ref: 'v0.9.2'
         commit: 'sha1-1b4550e929643b8b26a62303c6bd64814271a4f1'
