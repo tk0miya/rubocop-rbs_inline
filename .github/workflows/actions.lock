@@ -7,7 +7,7 @@ workflows:
         - 'actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
     '.github/workflows/ci.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f'
+        - 'ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
     '.github/workflows/dependabot-auto-label.yml':
         - 'actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
         - 'dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
@@ -15,10 +15,10 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
         - 'peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1'
-        - 'ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f'
+        - 'ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
     '.github/workflows/release.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f'
+        - 'ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
         - 'rubygems/release-gem@2654a0fe0dc39725c07fe84d7fe863a084f2424e'
     '.github/workflows/workflow-lint.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -49,9 +49,9 @@ dependencies:
         commit: 'sha1-3ffccacd46053766916f087ce41d627c0b8cf2d1'
         owner_id: 18365890
         repo_id: 197176365
-    'ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f':
-        ref: 'v1.345.0'
-        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
+    'ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7':
+        ref: 'v1.348.0'
+        commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
         owner_id: 210414
         repo_id: 231208785
     'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f':
