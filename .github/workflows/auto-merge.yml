@@ -1,14 +1,16 @@
 name: Auto merge Pull Requests
 on:
   pull_request:
-    types: [labeled]
+    types: [labeled, synchronize]
 
 permissions: {}
 
 jobs:
   auto-merge:
     runs-on: ubuntu-latest
-    if: github.event.label.name == 'auto-merge'
+    if: |
+      (github.event.action == 'labeled' && github.event.label.name == 'auto-merge') ||
+      (github.event.action == 'synchronize' && contains(github.event.pull_request.labels.*.name, 'auto-merge'))
     steps:
       - uses: actions/create-github-app-token@v3.5.0
         id: app-token
@@ -20,7 +22,13 @@ jobs:
       - name: Approve a PR
         run: |
           gh pr review --approve "$PR_URL"
-          gh pr merge --auto --merge "$PR_URL"
+          # GitHub が mergeability を再計算している間は失敗することがあるためリトライする
+          for i in 1 2 3 4 5; do
+            gh pr merge --auto --merge "$PR_URL" && exit 0
+            echo "Failed to merge (attempt $i)"
+            sleep 10
+          done
+          exit 1
         env:
           PR_URL: ${{github.event.pull_request.html_url}}
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
