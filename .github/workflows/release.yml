@@ -24,7 +24,7 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1.349.0
         with:
-          ruby-version: 3.3
+          ruby-version: ruby
           # Skip bundler cache to avoid the cache-poisoning attack at release time:
           # a poisoned cache written from a PR could otherwise be reused here
           # and end up shipped to RubyGems.
